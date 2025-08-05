@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Widgets basicos</string>
+    <string name="widgets_b_sicos_en_android">Widgets Básicos en Android</string>
+    <string name="nombre">Nombre</string>
+    <string name="primer_apellido">Primer Apellido</string>
+    <string name="segundo_apellido">Segundo Apellido</string>
+    <string name="n_mero_de_carnet">Número de Carnet</string>
+    <string name="direcci_n">Dirección</string>
+    <string name="e_mail">E-Mail</string>
+    <string name="tel_fono">Teléfono</string>
+    <string name="celular">Celular</string>
+    <string name="registrarse">Registrarse</string>
+</resources>
